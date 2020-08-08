@@ -1,0 +1,1 @@
+[ПАК-ВМ](https://pack-vm.com.ua/). All rights reserved.
